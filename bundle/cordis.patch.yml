@@ -1,0 +1,4 @@
+- insert:
+    - id: dsh-video-skills
+      name: '@local/dsh-video-skills'
+      config: {}
