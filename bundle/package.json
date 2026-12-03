@@ -1,0 +1,25 @@
+{
+  "name": "@local/dsh-video-skills",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "B站视频关键帧旁路法总结技能：字幕/AI总结被登录墙挡时用 videoshot 逐帧读图",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "video_chapter_summary.py"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
