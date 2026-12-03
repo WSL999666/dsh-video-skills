@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Bilibili video chapter summary skills",
+    "description": "Two skills for summarizing videos when subtitles and AI summaries are login-gated: read public videoshot sprite frames to extract plugin lists or chapter-level notes.",
+    "detail": "docs/DETAIL.md"
+  }
+}
